@@ -1,0 +1,13 @@
+{
+  "name": "cypress-agenda-contatos",
+  "version": "1.0.0",
+  "description": "Projeto de testes E2E com Cypress para a aplicação Agenda de Contatos (EBAC) - https://ebac-agenda-contatos-tan.vercel.app/",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run"
+  },
+  "devDependencies": {
+    "cypress": "^13.13.0"
+  }
+}

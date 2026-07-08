@@ -1,0 +1,14 @@
+{
+  "contatoValido": {
+    "nome": "Maria",
+    "sobrenome": "Silva",
+    "telefone": "11987654321",
+    "email": "maria.silva@teste.com"
+  },
+  "contatoAtualizado": {
+    "nome": "Maria",
+    "sobrenome": "Souza",
+    "telefone": "11912345678",
+    "email": "maria.souza@teste.com"
+  }
+}
